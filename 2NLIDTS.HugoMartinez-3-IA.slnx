@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="2NLIDTS.HugoMartinez-3-IA/2NLIDTS.HugoMartinez-3-IA.vcxproj" />
+</Solution>
